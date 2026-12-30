@@ -1,5 +1,9 @@
 # Coonoor Road
 
+## [▶ Play the game](https://kishore100100.github.io/coonoor-road/)
+
+Runs in the browser, nothing to install: **https://kishore100100.github.io/coonoor-road/**
+
 Drive a crystal blue Škoda Slavia, a silver Honda City or a cherry red Maruti Alto down the real road from Aruvankadu to Coonoor (about 6 km, on NH 181 in the Nilgiris). The rest of the road, from Ooty, is in the route data and comes later.
 
 **From map data:** the road's line, bends, climbs and descents, the shape of the hills near and far, village names, side roads, the positions of landmarks (church, station, bus stand, police, post offices, hospitals, mosques, bus stops, petrol stations, railway bridge), and which areas are built up, wooded or open.
